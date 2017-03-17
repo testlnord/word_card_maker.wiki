@@ -1,0 +1,3 @@
+# Dict
+## translate
+`/dict/translate`
