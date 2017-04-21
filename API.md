@@ -12,7 +12,7 @@
 `GET` to `/cards?cardId=<card id>`
 
 ## List cards in deck
-`GET`to `/cards?deck=<deck name>`
+`GET -d deck=<deck name>` to `/lesson`
 
 ## Change language
 `GET` to `/settings?targetLanguage=<target language abbreviation>&sourceLanguage=<source language abbreviation>`
