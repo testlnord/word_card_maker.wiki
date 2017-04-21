@@ -1,5 +1,3 @@
-# Dict
-
 ## Auth
 
 `POST -H "Content-Type: application/json"  -d '{"username":<username>, "password":<password>}'` to  `/auth`
